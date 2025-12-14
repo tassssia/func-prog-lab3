@@ -1,0 +1,30 @@
+Programming   is   not    just    about writing  code.  
+It   is  about    thinking,     abstraction,    and   structure.
+
+What   is    a   program?     
+A    program   is   a   sequence    of   instructions   that   a   computer   can   execute!
+
+Many    students   ask:   what    programming   language   should   I   learn   first?    
+The   answer   depends   on   your   goals,   your   background,   and   your   mindset.
+
+Functional    programming    emphasizes   immutability,    pure   functions,    and    expressions.  
+Object-oriented    programming    focuses    on   objects,   classes,   and   encapsulation.
+
+Can   programming   be   fun?   
+Yes,   programming   can   be   very   fun   and   rewarding!
+
+Some   words   appear   many   times   in   this   text.  
+Some   words   appear   again   and   again   in   this   text.
+
+Level   radar   stats   refer   to   palindromes   like   level   or   radar.  
+Never   odd   or   even   is   a   famous   palindrome.
+
+Look   at   (this   example)   and   (another   longer   example   here)   please.  
+Sometimes   substrings   begin   and   end   with   the   same   symbols.
+
+Tabs	and        multiple      spaces		should     be   normalized   properly.
+
+Learning   Haskell   requires   patience,   practice,   and   persistence.  
+Why   does   Haskell   feel   so   different   at   first?
+
+Programming   teaches   you   how   to   think,   not   what   to   think.  

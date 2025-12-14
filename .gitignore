@@ -1,0 +1,11 @@
+# Haskell / Cabal
+dist-newstyle/
+.cabal-sandbox/
+*.hi
+*.o
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
